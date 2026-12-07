@@ -16,8 +16,8 @@
      ----------------------------------------------------- */
   var CONFIG = {
     promptPackUrl: "",
-    channelUrl: "",
-    channelLabel: "소식 채널 열기",
+    channelUrl: "https://www.instagram.com/isuyeon682/",
+    channelLabel: "인스타 @isuyeon682 바로가기",
     affiliate: {}
   };
 
@@ -984,7 +984,7 @@
     }
     openSoon(
       "곧 오픈 예정이에요!",
-      "프롬프트 100선을 지금 다듬고 있어요. 오픈하면 이 버튼이 결제 페이지로 바로 연결되고, 소식은 아래 '새 툴 소식'에서 먼저 알려드릴게요.",
+      "프롬프트 100선을 지금 다듬고 있어요. 오픈하면 이 버튼이 결제 페이지로 바로 연결되고, 소식은 인스타 @isuyeon682에서 먼저 알려드릴게요.",
       CONFIG.channelUrl, CONFIG.channelLabel
     );
   });
@@ -1022,6 +1022,19 @@
     $("statFree").textContent = String(TOOLS.filter(function (t) { return t.price === "free"; }).length);
     $("statCat").textContent = String(Object.keys(CATS).length);
   }
+
+  // 소식 채널이 설정돼 있으면 버튼 문구를 채널에 맞추고, 새 창으로 열린다는 걸 알린다
+  (function applyChannelCta() {
+    var btn = $("channelCta");
+    if (!btn || !CONFIG.channelUrl) return;
+    btn.removeAttribute("aria-haspopup");
+    btn.openInNewTab = true;
+    btn.textContent = CONFIG.channelLabel;
+    var arrow = document.createElement("span");
+    arrow.setAttribute("aria-hidden", "true");
+    arrow.textContent = " →";
+    btn.appendChild(arrow);
+  })();
 
   initStats();
   renderTools();
