@@ -15,7 +15,7 @@
                       예) { krea: "https://...", elevenlabs: "https://..." }
      ----------------------------------------------------- */
   var CONFIG = {
-    promptPackUrl: "",
+    promptPackUrl: "https://litt.ly/isuyeon682/sale/mbm3d1l",
     channelUrl: "https://www.instagram.com/isuyeon682/",
     channelLabel: "인스타 @isuyeon682 바로가기",
     affiliate: {}
