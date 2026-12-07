@@ -1028,7 +1028,6 @@
     var btn = $("channelCta");
     if (!btn || !CONFIG.channelUrl) return;
     btn.removeAttribute("aria-haspopup");
-    btn.openInNewTab = true;
     btn.textContent = CONFIG.channelLabel;
     var arrow = document.createElement("span");
     arrow.setAttribute("aria-hidden", "true");
