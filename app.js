@@ -18,7 +18,10 @@
     promptPackUrl: "https://litt.ly/isuyeon682/sale/mbm3d1l",
     channelUrl: "https://www.instagram.com/isuyeon682/",
     channelLabel: "인스타 @isuyeon682 바로가기",
-    affiliate: {}
+    affiliate: {
+      // Gamma 제휴 프로그램(PartnerStack 승인 2026-12-09, 첫해 매출 25%)
+      gamma: "https://try.gamma.app/h1ligd4f6gya"
+    }
   };
 
   /* -----------------------------------------------------
@@ -114,6 +117,16 @@
       features: ["템플릿으로 카드뉴스·썸네일·발표자료 제작", "Magic Studio로 배경 제거·이미지 생성", "인스타·블로그 규격 프리셋"],
       free: "무료 플랜에 기본 템플릿과 AI 기능 일부가 포함됩니다. 프리미엄 소재와 워터마크 제거는 유료입니다.",
       tags: ["디자인", "카드뉴스", "썸네일", "템플릿", "캔바"]
+    },
+    {
+      id: "gamma", name: "Gamma", maker: "Gamma", cat: "image", price: "freemium", ko: "full",
+      officialUrl: "https://gamma.app",
+      affiliateUrl: "",
+      featured: true,
+      tagline: "주제 한 줄로 발표자료·문서·웹페이지 초안을 만드는 AI",
+      features: ["주제나 개요를 넣으면 슬라이드·문서·카드뉴스 초안 생성", "PPTX·PDF로 내보내 파워포인트·구글 슬라이드에서 마무리 편집", "AI 에이전트로 카드 추가·레이아웃·이미지 바꾸기"],
+      free: "무료 플랜은 가입할 때 400 크레딧을 주고 매달 다시 채워지지 않습니다. 한 번에 슬라이드 10장까지 생성되고, 공유·내보내기 결과물에는 'Made with Gamma' 표시가 붙습니다. 크레딧은 친구 추천(1명당 200)으로 더 모을 수 있습니다(2026-12 Gamma 도움말 기준).",
+      tags: ["프레젠테이션", "PPT", "발표자료", "슬라이드", "문서", "카드뉴스", "감마"]
     },
     {
       id: "krea", name: "Krea", maker: "Krea AI", cat: "image", price: "freemium", ko: "partial",

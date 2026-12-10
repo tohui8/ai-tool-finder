@@ -266,6 +266,7 @@ img { max-width: 100%; }
 .empty-sub { font-size: 14px; color: var(--muted); margin: 6px 0 16px; }
 .note { margin-top: 18px; font-size: 12.8px; color: var(--muted-2); line-height: 1.6; }
 .note strong { color: var(--muted); }
+.note-sub { display: block; margin-top: 2px; }
 
 /* ---------- 비교 바 ---------- */
 body.has-compare { padding-bottom: 84px; transition: padding-bottom .2s ease; }

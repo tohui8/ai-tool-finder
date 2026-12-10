@@ -1,10 +1,10 @@
 # AI 툴 파인더
 
-무료로 쓸 수 있는 AI 툴 16개를 목적별·요금제별로 비교하고, 목적에 맞는 프롬프트를 즉석에서 만들어 복사하는 정적 웹사이트입니다.
+무료로 쓸 수 있는 AI 툴 17개를 목적별·요금제별로 비교하고, 목적에 맞는 프롬프트를 즉석에서 만들어 복사하는 정적 웹사이트입니다.
 빌드 도구 없이 `index.html`을 열면 그대로 동작합니다.
 
 - 주소(예정): https://tohui8.github.io/ai-tool-finder/
-- 요금제 정보 기준일: **2026-12-06** (무료 범위·가격은 자주 바뀌므로 공식 사이트 확인 안내를 함께 표시)
+- 요금제 정보 기준일: **2026-12-06** (Gamma는 2026-12-10 Gamma 도움말에서 재확인). 무료 범위·가격은 자주 바뀌므로 공식 사이트 확인 안내를 함께 표시합니다.
 
 ## 구성
 
@@ -34,6 +34,7 @@
     channelUrl: "https://www.instagram.com/...", // 소식 채널(뉴스레터·인스타·스레드)
     channelLabel: "인스타에서 받기",
     affiliate: {                                // 툴 id별 제휴(파트너스) 링크
+      gamma: "https://try.gamma.app/...",        // Gamma (첫해 매출 25%)
       krea: "https://...",
       elevenlabs: "https://..."
     }
@@ -48,7 +49,7 @@
 | `affiliate` | 카드 버튼이 `officialUrl`(공식 사이트)로 연결 |
 
 제휴 링크가 들어간 카드는 버튼 문구가 **바로가기**로 바뀌고 `rel="sponsored"`가 붙습니다.
-(푸터에 제휴 링크 고지 문구가 있습니다.)
+(푸터에 제휴 링크 고지 문구가 있습니다.) 2026-12-10 현재 연결된 제휴 링크는 **Gamma** 하나입니다.
 
 ## 툴 목록 수정 방법
 
@@ -72,7 +73,7 @@
 }
 ```
 
-현재 `featured: true`는 **Krea · ElevenLabs · Canva · Perplexity** 4개입니다.
+현재 `featured: true`는 **Krea · ElevenLabs · Canva · Perplexity · Gamma** 5개입니다.
 
 ## GitHub Pages 배포
 
